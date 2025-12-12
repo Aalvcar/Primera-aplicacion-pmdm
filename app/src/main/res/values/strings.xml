@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Bienvenido a Android</string>
+    <string name="hello_world">La primera aplicación móvil Android de Antonio Álvarez Cárdenas</string>
+    <string name="finalizar">Finalizar</string>
+</resources>
